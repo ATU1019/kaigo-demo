@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>介護まるごとAI デモ</title>
+<meta name="robots" content="noindex" />
+<link rel="stylesheet" href="css/app.css?v=12" />
+</head>
+<body>
+<header class="app-head">
+  <button class="icon-btn menu-btn" id="menuBtn" aria-label="メニュー">☰</button>
+  <a class="brand" href="#/home"><span class="brand-mark">AI</span><span>介護まるごとAI<small>デモ版 ／ MiraCare</small></span></a>
+  <span class="demo-badge">架空のデータで動いています</span>
+  <span class="head-spacer"></span>
+  <div class="view-seg" role="group" aria-label="表示の切り替え"><button id="to3d" aria-pressed="false">3D詰め所</button><button class="on" aria-pressed="true">通常画面</button></div>
+  <label class="fac-switch"><span>表示中の施設</span><select id="facSel"></select></label>
+  <button class="icon-btn" id="resetBtn" aria-label="初期化" title="入力したデータを消して最初に戻す">↺ 初期化</button>
+</header>
+<nav class="side" id="side" aria-label="機能一覧"></nav>
+<main class="main" id="main"></main>
+
+<script src="js/core.js?v=12"></script>
+<script src="js/data.js?v=12"></script>
+<script src="js/modules/home.js?v=12"></script>
+<script src="js/modules/facility.js?v=12"></script>
+<script src="js/modules/pr.js?v=12"></script>
+<script src="js/modules/office.js?v=12"></script>
+<script src="js/modules/copier.js?v=12"></script>
+<script src="js/modules/mgmt.js?v=12"></script>
+<script src="js/modules/hq.js?v=12"></script>
+<script src="js/view3d.js?v=12"></script>
+<script>KD.start(); KD3D.start();</script>
+</body>
+</html>
